@@ -1,0 +1,61 @@
+# Project 04 – First Machine Learning Classifier
+
+## About the Project
+This project focuses on building a Machine Learning model using Python and Scikit-Learn.
+
+The main objective is to predict whether a Titanic passenger survived or not using a Decision Tree Classifier.
+
+## Technologies Used
+- Python
+- Google Colab
+- Pandas
+- Seaborn
+- Matplotlib
+- Scikit-Learn
+
+## Dataset
+The Titanic dataset is used for prediction.
+
+The following features are considered:
+- Passenger Class (Pclass)
+- Gender (Sex)
+- Age
+- Fare
+
+**Target:** Survived (0 = Not Survived, 1 = Survived)
+
+## Project Steps
+1. Load the Titanic dataset.
+2. Prepare and clean the data.
+3. Convert gender into numerical values.
+4. Split the dataset into training and testing sets.
+5. Calculate baseline accuracy.
+6. Train a Decision Tree Classifier.
+7. Evaluate the model using accuracy and confusion matrix.
+8. Analyze overfitting using different tree depths.
+9. Display feature importance.
+
+## Machine Learning Algorithm
+**Decision Tree Classifier**
+
+- Maximum Depth: 4
+- Test Size: 20%
+- Random State: 42
+
+## Evaluation Metrics
+- Baseline Accuracy
+- Model Accuracy
+- Confusion Matrix
+- Feature Importance
+
+## Expected Output
+- Dataset preview
+- Model accuracy
+- Confusion matrix
+- Feature importance
+- Overfitting analysis graph
+
+## Conclusion
+This project helps understand the basic Machine Learning workflow, including data preparation, model training, testing, evaluation and overfitting analysis.
+
+**Project Status:** Completed
